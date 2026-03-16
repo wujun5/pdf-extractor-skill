@@ -1,12 +1,4 @@
-# PDF Extractor Skill - Python依赖
-
-# PDF处理
 pdfminer.six>=20221102
 PyMuPDF>=1.23.0
 Pillow>=10.0.0
-
-# OCR识别
 pytesseract>=0.3.10
-
-# 可选依赖（用于增强功能）
-# tesseract-ocr (系统级，需要单独安装)
